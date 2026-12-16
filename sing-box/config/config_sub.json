@@ -47,7 +47,6 @@
   ],
   "outbounds": [
     {"tag": "默认", "type": "selector", "interrupt_exist_connections": true, "outbounds": ["👑 自建", "🇺🇸 美国", "🇭🇰 香港", "🇹🇼 台湾", "🇸🇬 新加坡", "🇯🇵 日本"]},
-    {"tag": "🖥 SSH", "type": "selector", "interrupt_exist_connections": false, "outbounds": ["默认", "直连"], "default": "直连"},
     {"tag": "✈️ Telegram", "type": "selector", "interrupt_exist_connections": true, "outbounds": ["默认", "👑 自建", "🇺🇸 美国", "🇭🇰 香港", "🇹🇼 台湾", "🇸🇬 新加坡", "🇯🇵 日本"]},
     {"tag": "▶️ YouTube", "type": "selector", "interrupt_exist_connections": true, "outbounds": ["默认", "👑 自建", "🇺🇸 美国", "🇭🇰 香港", "🇹🇼 台湾", "🇸🇬 新加坡", "🇯🇵 日本"]},
     {"tag": "📺 Netflix", "type": "selector", "interrupt_exist_connections": true, "outbounds": ["默认", "👑 自建", "🇺🇸 美国", "🇭🇰 香港", "🇹🇼 台湾", "🇸🇬 新加坡", "🇯🇵 日本"]},
@@ -77,7 +76,6 @@
       {"network": "icmp", "action": "resolve"},
       {"network": "icmp", "outbound": "直连"},
       {"rule_set": "geosite-private", "outbound": "直连"},
-      {"network": "tcp", "ip_cidr": ["68.68.250.97/32", "82.158.226.4/32"], "port": 22, "outbound": "🖥 SSH"},
       {"ip_cidr": "82.158.226.4/32", "outbound": "👑 自建"},
       {"type": "logical", "mode": "or", "rules": [{"domain_suffix": ["nuphyio.com", "aihot.virxact.com"]}], "outbound": "直连"},
       {"rule_set": ["geosite-category-ai-!cn", "geosite-openai", "geosite-anthropic", "geosite-google-gemini"], "outbound": "🤖 AI"},
