@@ -27,10 +27,6 @@ const CONFIG = {
       tags: String.raw`^(?!.*自建).*(港|hk|hongkong|hong kong|🇭🇰)`,
     },
     {
-      outbound: "🇹🇼 台湾",
-      tags: String.raw`^(?!.*自建).*(台|tw|taiwan|🇹🇼)`,
-    },
-    {
       outbound: "🇯🇵 日本",
       tags: String.raw`^(?!.*自建).*(日本|jp|japan|🇯🇵)`,
     },
