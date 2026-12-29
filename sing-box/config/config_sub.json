@@ -76,7 +76,7 @@
       {"network": "icmp", "outbound": "直连"},
       {"rule_set": "geosite-private", "outbound": "直连"},
       {"ip_cidr": "82.158.226.4/32", "outbound": "👑 自建"},
-      {"type": "logical", "mode": "or", "rules": [{"domain_suffix": ["nuphyio.com", "aihot.virxact.com", "mianshiya.com"]}], "outbound": "直连"},
+      {"type": "logical", "mode": "or", "rules": [{"domain_suffix": ["nuphyio.com", "aihot.virxact.com", "mianshiya.com", "vmcardio.com"]}], "outbound": "直连"},
       {"rule_set": ["geosite-category-ai-!cn", "geosite-openai", "geosite-anthropic", "geosite-google-gemini"], "outbound": "🤖 AI"},
       {"rule_set": "geosite-youtube", "outbound": "▶️ YouTube"},
       {"rule_set": "geosite-google", "outbound": "🌐 Google"},
